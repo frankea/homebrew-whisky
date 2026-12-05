@@ -1,6 +1,6 @@
 cask "whisky" do
-  version "3.10.4"
-  sha256 "885278da82041359ad8f4b87db8b933c81f78d02ecc993695a0a83716b1081df"
+  version "3.10.5"
+  sha256 "4d9c1e6970ce6e941990314b33f737f0747355adf5dda04eb95877bd581f684c"
 
   url "https://github.com/frankea/Whisky/releases/download/app-v#{version}/Whisky-#{version}.dmg"
   name "Whisky"
